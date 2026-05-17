@@ -77,15 +77,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-vertical-shot-old-car-front-side_181624-25330.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-vertical-shot-old-car-front-side_181624-25330.jpg?_wi=1",
           imageAlt: "Exterior wash",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-mechanic-cleaning-repaired-car-tire-with-cloth-workshop_637285-7624.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-mechanic-cleaning-repaired-car-tire-with-cloth-workshop_637285-7624.jpg?_wi=1",
           imageAlt: "Equipment setup",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-his-car-garage_1157-26072.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-his-car-garage_1157-26072.jpg?_wi=1",
           imageAlt: "Interior cleaning",
         },
         {
@@ -146,7 +146,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/beautiful-car-washing-service_23-2149212213.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-vertical-shot-old-car-front-side_181624-25330.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-vertical-shot-old-car-front-side_181624-25330.jpg?_wi=2",
           imageAlt: "exterior wash foam spray",
         },
         {
@@ -161,7 +161,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/man-servant-cleaning-house_23-2149587682.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-mechanic-cleaning-repaired-car-tire-with-cloth-workshop_637285-7624.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mid-adult-mechanic-cleaning-repaired-car-tire-with-cloth-workshop_637285-7624.jpg?_wi=2",
           imageAlt: "exterior wash foam spray",
         },
         {
@@ -176,7 +176,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-changing-wheels-car_1303-26657.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-his-car-garage_1157-26072.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-his-car-garage_1157-26072.jpg?_wi=2",
           imageAlt: "exterior wash foam spray",
         },
       ]}
