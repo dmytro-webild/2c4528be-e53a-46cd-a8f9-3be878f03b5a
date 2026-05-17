@@ -41,7 +41,7 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "#contact"},
       ]}
-      brandName="DetailPro Mobile"
+      brandName="WEC Mobile Detailing"
       button={{
         text: "Book Now",        href: "#contact"}}
     />
@@ -84,9 +84,9 @@ export default function LandingPage() {
       description="We are passionate detailers dedicated to restoring your vehicle's beauty. Our team uses premium products to ensure your car looks as good as new."
       metrics={[
         {
-          value: "1000+",          title: "Cars Detailed"},
+          value: "300+",          title: "Cars Detailed"},
         {
-          value: "500+",          title: "Happy Clients"},
+          value: "300+",          title: "Happy Clients"},
         {
           value: "5",          title: "Years Experience"},
       ]}
@@ -141,7 +141,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "basic",          badge: "Express",          price: "$89",          subtitle: "Perfect for quick refreshes",          features: [
+          id: "basic",          badge: "Express",          price: "$124",          subtitle: "Perfect for quick refreshes",          features: [
             "Exterior hand wash",            "Tire shine",            "Glass cleaning"],
           buttons: [
             {
@@ -149,7 +149,7 @@ export default function LandingPage() {
           ],
         },
         {
-          id: "pro",          badge: "Popular",          price: "$189",          subtitle: "Complete shine solution",          features: [
+          id: "pro",          badge: "Popular",          price: "$249",          subtitle: "Complete shine solution",          features: [
             "Everything in Express",            "Interior vacuuming",            "Wax protection",            "Leather conditioning"],
           buttons: [
             {
@@ -157,7 +157,7 @@ export default function LandingPage() {
           ],
         },
         {
-          id: "premium",          badge: "Ultimate",          price: "$289",          subtitle: "Showroom quality detailing",          features: [
+          id: "premium",          badge: "Ultimate",          price: "$399",          subtitle: "Showroom quality detailing",          features: [
             "Everything in Popular",            "Steam clean",            "Engine bay wash",            "Paint sealant"],
           buttons: [
             {
@@ -181,7 +181,7 @@ export default function LandingPage() {
         {
           id: "m2",          value: "100%",          title: "Customer Satisfaction",          description: "Unmatched service quality",          imageSrc: "http://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881304.jpg"},
         {
-          id: "m3",          value: "100%",          title: "Paint Protection",          description: "Safe for all finishes",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193558.jpg"},
+          id: "m3",          value: "100%",          title: "Quality Guarantee",          description: "Safe for all Customers",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193558.jpg"},
       ]}
       title="Quality That Speaks Volumes"
       description="Precision performance across every stage of the process."
