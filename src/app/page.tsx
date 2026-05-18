@@ -141,7 +141,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "basic",          badge: "Express",          price: "$124",          subtitle: "Perfect for quick refreshes",          features: [
+          id: "basic",          badge: "Express",          price: "$99",          subtitle: "Perfect for quick refreshes",          features: [
             "Exterior hand wash",            "Tire shine",            "Glass cleaning"],
           buttons: [
             {
@@ -242,7 +242,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterBaseCard
-      logoText="DetailPro Mobile"
+      logoText="WEC Mobile Detailing"
       columns={[
         {
           title: "Company",          items: [
