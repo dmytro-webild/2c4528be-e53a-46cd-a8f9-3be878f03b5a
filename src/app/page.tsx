@@ -70,7 +70,7 @@ export default function LandingPage() {
         {
           imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-cleaning-car-exterior_23-2148194110.jpg",          imageAlt: "Waxing shine"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/everyday-bath-utensils-dark-marble-background_58702-17754.jpg",          imageAlt: "Cleaning supplies"},
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3DrWqzoa25LWwXbrpEpJ0Bq0UGZ/uploaded-1785847520645-hieggpjy.jpg",          imageAlt: "Cleaning supplies"},
         {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3DrWqzoa25LWwXbrpEpJ0Bq0UGZ/uploaded-1785847487489-xa3szvwm.jpg",          imageAlt: "Finished shine"},
       ]}
