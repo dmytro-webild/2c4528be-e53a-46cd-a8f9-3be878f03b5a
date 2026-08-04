@@ -37,7 +37,7 @@ export default function AboutPage() {
             { value: "5+", title: "Years Experience" },
             { value: "100%", title: "Dedication" },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/man-white-shirt-wipes-car-car-wash_1157-27343.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/man-white-shirt-wipes-car-car-wash_1157-27343.jpg?_wi=2"
           imageAlt="Haeger Detailing"
         />
         <FooterBaseCard
